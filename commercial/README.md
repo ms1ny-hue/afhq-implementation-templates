@@ -1,0 +1,7 @@
+# Commercial and product execution templates
+
+All blue-numbered example inputs are editable. Examples are hypothetical and intentionally free of personal data. XLSX only; no macros, links to external data, or live connections.
+
+- **buyer-trigger-to-pilot.xlsx** → https://agenticfinancehq.com/resources/how-agentic-gtm-companies-work and https://agenticfinancehq.com/resources/builder-opportunities. Map a verified trigger to an owner, comparison method, and minimum outcome; test it with a second-shift logistics example. The displayed example clears an arithmetic gate, not evidence of a real customer result. Compare like-for-like batches, including review and corrections.
+- **partner-vs-direct-economics.xlsx** → https://agenticfinancehq.com/resources/sales-hire-or-channel-partner. Compare direct and partner alternatives over the same 12 months. Example is an education software reseller. Use in-period cash and total cost, not pipeline face value; partner-sourced opportunities must be distinct. Low/base/high are scenarios, not probabilities. The model does not assume channel exclusivity or establish legal rights.
+- **first-customer-offer-scoreboard.xlsx** → https://agenticfinancehq.com/resources/before-you-build. Scope a paid, bounded offer, calculate a quote floor and maximum hours, and leave the outcome blank until buyer acceptance is observed. Example is a SaaS help-center migration. Set collection assumptions and a labor rate before quoting; workbook does not estimate taxes or establish a market price.
