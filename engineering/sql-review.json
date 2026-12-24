@@ -1,0 +1,9 @@
+{
+  "cutoff_utc":"2026-11-01T00:00:00Z",
+  "selection_version":"attendance-review-v1",
+  "minimum_attended":2,
+  "members":[["m1","opt_in"],["m2","opt_out"],["m3","opt_in"]],
+  "attendance":[["a1","m1","attended","2026-10-10T10:00:00Z"],["a2","m1","attended","2026-10-11T10:00:00Z"],["a3","m2","attended","2026-10-10T10:00:00Z"],["a4","m2","attended","2026-10-11T10:00:00Z"],["a5","m3","attended","2026-10-10T10:00:00Z"],["a6","m3","attended","2026-11-01T00:00:00Z"]],
+  "expected_review":[["m1",2]],
+  "dispatch":"disabled"
+}
