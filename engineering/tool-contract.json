@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "workflow": "library-hold-status",
+  "policy": {"principal_role":"member","allowed_tool":"read_hold","allowed_status":["ready","waiting"],"result_fields":["status","evidence_ref"],"max_calls":1},
+  "trusted_context": {"role":"member","member_id":"member-17","allowed_hold_ids":["hold-42"]},
+  "request": {"tool":"read_hold","arguments":{"hold_id":"hold-42"}},
+  "tool_result": {"status":"ready","evidence_ref":"hold-42"},
+  "response": {"type":"answer","status":"ready","evidence_ref":"hold-42"}
+}
