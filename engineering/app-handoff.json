@@ -1,0 +1,8 @@
+{
+ "feature":"museum loan request",
+ "boundary":[["browser","submit request"],["api","validate state and role"],["database","store state and event atomically"],["worker","deliver already-authorized notification"]],
+ "transitions":[["draft","submit","submitted","curator"],["submitted","accept","accepted","lending_staff"],["submitted","decline","declined","lending_staff"]],
+ "fixture":[["req-9","submit","curator","event-1"],["req-9","submit","curator","event-1"],["req-9","accept","curator","event-2"],["req-9","accept","lending_staff","event-3"]],
+ "expected":{"state":"accepted","outbox":["event-1","event-3"],"results":["applied","replayed","denied","applied"]},
+ "release":{"flag":"loan-request-v1","default":false,"rollback":"Disable new submissions; keep history and drain authorized notifications."}
+}
